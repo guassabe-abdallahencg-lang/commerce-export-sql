@@ -1,0 +1,16 @@
+id_export,id_entreprise,id_pays,produit,incoterm,montant_mad,date_export,statut
+1,1,1,Tomates fraîches,FOB,420000,2026-01-15,Livrée
+2,1,2,Agrumes,CIF,310000,2026-02-10,Livrée
+3,1,3,Huile d'olive,FOB,540000,2026-03-05,Livrée
+4,2,1,Vêtements prêt-à-porter,DAP,780000,2026-02-20,Livrée
+5,2,4,Tissus coton,FOB,450000,2026-04-12,En transit
+6,2,2,Vêtements prêt-à-porter,DAP,690000,2026-05-18,Livrée
+7,3,6,Engrais phosphatés,CIF,2400000,2026-03-22,Livrée
+8,3,7,Engrais phosphatés,CIF,1850000,2026-06-30,Livrée
+9,3,5,Acide phosphorique,FOB,3200000,2026-07-14,En transit
+10,4,3,Faisceaux de câbles,DAP,1950000,2026-04-02,Livrée
+11,4,1,Faisceaux de câbles,DAP,2250000,2026-08-09,Livrée
+12,4,2,Pièces moteur,EXW,980000,2026-09-21,Annulée
+13,5,5,Huile d'argan,EXW,260000,2026-05-07,Livrée
+14,5,8,Huile d'argan,CIF,330000,2026-06-11,Livrée
+15,5,1,Savon et cosmétiques,EXW,185000,2026-10-03,En transit

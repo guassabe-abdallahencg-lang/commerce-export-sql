@@ -1,0 +1,10 @@
+id_pays,nom_pays,continent,devise
+1,France,Europe,EUR
+2,Espagne,Europe,EUR
+3,Allemagne,Europe,EUR
+4,Italie,Europe,EUR
+5,États-Unis,Amérique,USD
+6,Sénégal,Afrique,XOF
+7,Côte d'Ivoire,Afrique,XOF
+8,Émirats arabes unis,Asie,AED
+9,Brésil,Amérique,BRL
